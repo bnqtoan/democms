@@ -1,0 +1,10 @@
+{
+  "name": "demo123-cms",
+  "private": true,
+  "workspaces": ["admin", "packages/*"],
+  "scripts": {
+    "dev": "cd admin && npm run dev",
+    "build": "cd admin && npm run build",
+    "lint": "cd admin && npm run lint"
+  }
+}
